@@ -1,0 +1,8 @@
+sounddevice
+numpy
+evdev
+onnx-asr
+onnxruntime-gpu
+nvidia-cudnn-cu12==9.10.2.21
+nvidia-cublas-cu12==12.8.4.1
+huggingface_hub
